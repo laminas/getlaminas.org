@@ -263,5 +263,10 @@
     "packagistUrl": "https://packagist.org/packages/sirix/container-resolver",
     "keywords": ["container", "configuration"],
     "homepage": null
+  },
+  {
+    "packagistUrl": "https://packagist.org/packages/contenir/contenir-mail",
+    "keywords": ["mail", "email", "mime", "smtp", "imap", "pop3"],
+    "homepage": null
   }
 ]
